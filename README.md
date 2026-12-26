@@ -1,82 +1,67 @@
-<a href="https://www.nishantdev.online"><img src="images/banner.svg" width="100%" alt="Nishant Dev, beside a kolam: one line drawn around 25 dots"></a>
+<a href="https://www.nishantdev.online"><img src="https://raw.githubusercontent.com/n1shan1/n1shan1/output/kolam.svg" width="100%" alt="Nishant Dev, beside today's kolam: one line drawn around 25 dots"></a>
 
-I'm a full-stack developer in Chennai. I build backends, real-time dashboards and AI search, in TypeScript, Java and Python.
+**Come in, I'm Nishant.** I'm a full-stack developer in Chennai.
 
-I like the places where one part of a system hands over to the next. An enquiry becomes a booking. A question finds its paragraph. That is where things get lost, so that is where I work.
+On doorsteps here, people draw a new kolam in the morning: first the dots, then a line around all of them. This page gets a new one every morning too. It knows 544 of them, so the next repeat is about a year and a half away. You can [change one yourself](https://www.nishantdev.online) on my portfolio.
 
-**[See my portfolio](https://www.nishantdev.online)** or [hire me for your business](https://whyn.online). You can also find me on [LinkedIn](https://www.linkedin.com/in/nishantdev/) or [write an email](mailto:nishantdev03@gmail.com).
+<img src="images/coffee.svg" width="100%" alt="I work where one thing hands over to the next. Coffee is poured from a tumbler into a bowl and back, and nothing spills.">
 
-## Try these in your browser
+Filter coffee is poured back and forth until it's cool enough to drink. The trick is to spill nothing on the way.
 
-They open without an account. The companies and customers in them are invented, the code is real.
+Software has the same moment. An enquiry becomes a booking. A question finds its paragraph. That is where things get lost, so that is where I work.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://docket.nishantdev.online"><img src="images/docket.webp" alt="Docket's first page"></a>
-<h3>Docket</h3>
-Every enquiry gets a reply at once, then follow-ups until a visit is booked. After the job, it asks for a review.
-<br><br>
-<a href="https://docket.nishantdev.online">Open Docket</a> or <a href="https://github.com/n1shan1/docket">read the code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://counterfoil-quotes.vercel.app"><img src="images/counterfoil.webp" alt="Counterfoil's first page"></a>
-<h3>Counterfoil</h3>
-A quote becomes a private page. The customer picks options, accepts with a name and pays a test deposit.
-<br><br>
-<a href="https://counterfoil-quotes.vercel.app">Open Counterfoil</a> or <a href="https://github.com/n1shan1/quote-portal">read the code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://two-nails.vercel.app"><img src="images/two-nails.webp" alt="Two Nails' first page"></a>
-<h3>Two Nails</h3>
-Ad spend beside the jobs it won, in one report a week. The cheapest leads can be the most expensive jobs.
-<br><br>
-<a href="https://two-nails.vercel.app">Open Two Nails</a> or <a href="https://github.com/n1shan1/two-nails">read the code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://harrow.nishantdev.online"><img src="images/harrow-and-pike.webp" alt="The first page of Harrow &amp; Pike Roofing"></a>
-<h3>Harrow &amp; Pike</h3>
-A roofer's website that shows what you pay for, layer by layer, before it asks for the job.
-<br><br>
-<a href="https://harrow.nishantdev.online">Open Harrow &amp; Pike</a> or <a href="https://github.com/n1shan1/harrow-and-pike">read the code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://northbank.nishantdev.online"><img src="images/northbank.webp" alt="Northbank's first page, with a house cut open"></a>
-<h3>Northbank</h3>
-A heating company's website. You set the weather, and a house cut open shows where the air goes.
-<br><br>
-<a href="https://northbank.nishantdev.online">Open Northbank</a> or <a href="https://github.com/n1shan1/northbank">read the code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://vellan.nishantdev.online"><img src="images/studio-vellan.webp" alt="Studio Vellan's first page"></a>
-<h3>Studio Vellan</h3>
-An interior designer's website. Pick up a sample, and the light stays only where that material is used.
-<br><br>
-<a href="https://vellan.nishantdev.online">Open Studio Vellan</a> or <a href="https://github.com/n1shan1/studio-vellan">read the code</a>
-</td>
-</tr>
-</table>
+<img src="images/garland.svg" width="100%" alt="TypeScript, Java and Python, tied together like a garland of three flowers">
 
-## More to read
+TypeScript for the part people touch. Java for services that can't lose a message. Python for data and models.
 
-**With AI**
+<a href="https://ieeexplore.ieee.org/document/11176676"><img src="images/payments.svg" width="100%" alt="One of these 579 payments is a fraud. A line goes looking through the dots and loops around it."></a>
 
-- [Footnote](https://github.com/n1shan1/footnote) answers questions from a company's documents and marks the exact paragraph, or says it couldn't find one.
-- [Scrawl](https://github.com/n1shan1/scrawl) turns rough job notes and photos into a priced quote. The database works out the prices, never the model. [Try it](https://scrawl.nishantdev.online)
-- [NVIDIA RAG pipeline](https://github.com/n1shan1/nvidia-rag-pipeline) answers questions over your own notes with NVIDIA's embedding and chat models.
-- [Fraud detection](https://github.com/n1shan1/credit-card-fraud-detection-ml) is the code behind [a paper at IEEE ICCPCT 2025](https://ieeexplore.ieee.org/document/11176676), about finding 492 frauds in 284,807 payments.
+That was the balance in the card data I studied: 492 frauds in 284,807 payments. Call every payment honest and you're right 99.8% of the time, and you catch nobody. [My paper](https://ieeexplore.ieee.org/document/11176676) compares ways to do better.
 
-**Apps and services**
+### Ask me something
 
-- [Tearoff](https://github.com/n1shan1/tearoff) holds a roofing crew's job sheets, also without a signal. What the office doesn't have yet stays yellow.
-- [Sunup](https://github.com/n1shan1/sunup) is one page at 7 am: who waits for a reply, which quotes are about to end, and who has to be where.
-- [PMS platform](https://github.com/n1shan1/pms-platform) is a set of Java services that check, enrich and track stock trades. I built it with a teammate.
-- [Pocket Server](https://pocket.nishantdev.online) turns a spare Android phone into an AI server for your Wi-Fi. The app's code isn't public, but the site has a demo.
+<details>
+<summary>What if a service crashes halfway?</summary>
+<br>
 
-The READMEs of the newer projects say what was tested and what is still missing.
+Save the change and the message about it together, in one transaction. A second process sends the message when it can. Then a crash delays the message, but doesn't lose it. [How that works with Kafka](https://www.nishantdev.online/writing/designing-retry-safe-event-driven-systems-kafka)
 
-<sub>The drawing at the top is a kolam, the pattern people draw on doorsteps here. It is one single line around 25 dots.</sub>
+</details>
+
+<details>
+<summary>Why does an AI search give wrong answers about code?</summary>
+<br>
+
+Often because it was handed the wrong piece of it. Cut the files where the code has its own seams, not every 500 tokens, and search by keyword as well as by meaning. [What I'd fix first](https://www.nishantdev.online/writing/rag-for-codebases-retrieval-quality)
+
+</details>
+
+<details>
+<summary>How do you show 500 updates a second?</summary>
+<br>
+
+You don't. A screen redraws about 60 times a second, so keep the newest values in memory and draw once per frame. [How I did it for a price feed](https://www.nishantdev.online/writing/responsive-real-time-dashboards-websockets)
+
+</details>
+
+<details>
+<summary>Where did you learn this?</summary>
+<br>
+
+I finished a degree in computer science in 2025, with cloud computing as my specialization and 9.02 out of 10.
+
+</details>
+
+<details>
+<summary>Can I hire you?</summary>
+<br>
+
+Yes. I take on freelance projects: backends, live dashboards and AI search. [This is how we'd work together](https://whyn.online)
+
+</details>
+
+<br>
+
+<a href="https://www.nishantdev.online/#contact"><img src="images/note.svg" width="100%" alt="Before you go, leave me a note. A letter goes into an envelope and is sealed with a small kolam."></a>
+
+[Write to me](https://www.nishantdev.online/#contact), or find me on [LinkedIn](https://www.linkedin.com/in/nishantdev/). Everything I've built is on [my portfolio](https://www.nishantdev.online).

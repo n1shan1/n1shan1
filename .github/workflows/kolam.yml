@@ -1,0 +1,31 @@
+name: Kolam of the day
+
+on:
+  schedule:
+    - cron: "20 0 * * *" # 5:50 in the morning in Chennai. GitHub often starts a little later.
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ["tools/**", ".github/workflows/kolam.yml"]
+
+permissions:
+  contents: write
+
+concurrency: kolam
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node tools/kolam.mjs "$RUNNER_TEMP/kolam.svg"
+      - name: Replace yesterday's
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git switch --orphan output
+          cp "$RUNNER_TEMP/kolam.svg" kolam.svg
+          git add kolam.svg
+          git commit -m "Kolam of the day"
+          git push --force origin output
